@@ -1,0 +1,26 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD001,Laptop,Electronics,Dell,55000,28
+PROD002,Headphones,Accessories,Sony,3500,6
+PROD003,Smartphone,Home,HP,22000,70
+PROD004,Keyboard,Fashion,Samsung,1800,62
+PROD005,Mouse,Books,Apple,900,57
+PROD006,Monitor,Electronics,Boat,14000,35
+PROD007,Smartwatch,Accessories,Nike,6500,26
+PROD008,Speaker,Home,IKEA,4200,139
+PROD009,Tablet,Fashion,Puma,18000,22
+PROD010,USB Drive,Books,Logitech,700,108
+PROD011,Backpack,Electronics,Dell,1600,8
+PROD012,Desk Lamp,Accessories,Sony,1200,7
+PROD013,Water Bottle,Home,HP,500,23
+PROD014,Running Shoes,Fashion,Samsung,3200,55
+PROD015,T-Shirt,Books,Apple,900,59
+PROD016,Jeans,Electronics,Boat,2400,129
+PROD017,Notebook,Accessories,Nike,150,6
+PROD018,Novel,Home,IKEA,450,143
+PROD019,Office Chair,Fashion,Puma,8500,50
+PROD020,Coffee Maker,Books,Logitech,5200,139
+PROD021,Webcam,Electronics,Dell,4800,107
+PROD022,Power Bank,Accessories,Sony,2100,56
+PROD023,Router,Home,HP,2800,114
+PROD024,External SSD,Fashion,Samsung,7200,150
+PROD025,Fitness Band,Books,Apple,3900,71
